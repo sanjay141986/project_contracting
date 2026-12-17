@@ -1,0 +1,362 @@
+{
+ "actions": [],
+ "autoname": "naming_series:",
+ "creation": "2026-12-17 12:00:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "naming_series",
+  "project_boq",
+  "project",
+  "customer",
+  "company",
+  "column_break_1",
+  "posting_date",
+  "bill_no",
+  "billing_basis",
+  "status",
+  "currency",
+  "section_items",
+  "items",
+  "section_percent",
+  "work_completed_percent",
+  "section_summary",
+  "contract_value",
+  "cumulative_work_value",
+  "previous_billed_value",
+  "current_bill_value",
+  "column_break_sum",
+  "retention_percent",
+  "retention_amount",
+  "advance_recovery",
+  "other_deductions",
+  "net_amount",
+  "section_accounting",
+  "retention_account",
+  "column_break_acc",
+  "sales_invoice",
+  "retention_journal_entry",
+  "section_remarks",
+  "remarks",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "default": "RA-.YYYY.-",
+   "fieldname": "naming_series",
+   "fieldtype": "Select",
+   "hidden": 1,
+   "label": "Series",
+   "options": "RA-.YYYY.-",
+   "reqd": 1
+  },
+  {
+   "fieldname": "project_boq",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Project BOQ",
+   "options": "Project BOQ",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "project_boq.project",
+   "fieldname": "project",
+   "fieldtype": "Link",
+   "in_standard_filter": 1,
+   "label": "Project",
+   "options": "Project",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "project_boq.customer",
+   "fieldname": "customer",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Customer",
+   "options": "Customer",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "project_boq.company",
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "label": "Company",
+   "options": "Company",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "Today",
+   "fieldname": "posting_date",
+   "fieldtype": "Date",
+   "label": "Bill Date",
+   "reqd": 1
+  },
+  {
+   "description": "Sequence of this bill for the BOQ (RA-1, RA-2 ...)",
+   "fieldname": "bill_no",
+   "fieldtype": "Int",
+   "label": "RA Bill No.",
+   "no_copy": 1,
+   "read_only": 1
+  },
+  {
+   "default": "Measured Quantity",
+   "fieldname": "billing_basis",
+   "fieldtype": "Select",
+   "label": "Billing Basis",
+   "options": "Measured Quantity\nPercentage of Contract",
+   "reqd": 1
+  },
+  {
+   "default": "Draft",
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Status",
+   "no_copy": 1,
+   "options": "Draft\nSubmitted\nInvoiced\nCancelled",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "project_boq.currency",
+   "fieldname": "currency",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "label": "Currency",
+   "options": "Currency",
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval:doc.billing_basis=='Measured Quantity'",
+   "fieldname": "section_items",
+   "fieldtype": "Section Break",
+   "label": "Bill of Work Done"
+  },
+  {
+   "fieldname": "items",
+   "fieldtype": "Table",
+   "label": "Items",
+   "options": "Running Account Bill Item"
+  },
+  {
+   "depends_on": "eval:doc.billing_basis=='Percentage of Contract'",
+   "fieldname": "section_percent",
+   "fieldtype": "Section Break",
+   "label": "Work Completed"
+  },
+  {
+   "fieldname": "work_completed_percent",
+   "fieldtype": "Percent",
+   "label": "Cumulative Work Completed %",
+   "mandatory_depends_on": "eval:doc.billing_basis=='Percentage of Contract'"
+  },
+  {
+   "fieldname": "section_summary",
+   "fieldtype": "Section Break",
+   "label": "Bill Summary"
+  },
+  {
+   "fieldname": "contract_value",
+   "fieldtype": "Currency",
+   "label": "Contract Value",
+   "options": "currency",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cumulative_work_value",
+   "fieldtype": "Currency",
+   "label": "Cumulative Work Value",
+   "options": "currency",
+   "read_only": 1
+  },
+  {
+   "fieldname": "previous_billed_value",
+   "fieldtype": "Currency",
+   "label": "Less: Previous Bills",
+   "options": "currency",
+   "read_only": 1
+  },
+  {
+   "bold": 1,
+   "fieldname": "current_bill_value",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Current RA Bill Value",
+   "options": "currency",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_sum",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "retention_percent",
+   "fieldtype": "Percent",
+   "label": "Retention %"
+  },
+  {
+   "fieldname": "retention_amount",
+   "fieldtype": "Currency",
+   "label": "Retention Amount",
+   "options": "currency",
+   "read_only": 1
+  },
+  {
+   "description": "Portion of the customer's advance adjusted in this bill. For information; adjust the advance on the Sales Invoice.",
+   "fieldname": "advance_recovery",
+   "fieldtype": "Currency",
+   "label": "Advance Recovery",
+   "options": "currency"
+  },
+  {
+   "fieldname": "other_deductions",
+   "fieldtype": "Currency",
+   "label": "Other Deductions",
+   "options": "currency"
+  },
+  {
+   "bold": 1,
+   "fieldname": "net_amount",
+   "fieldtype": "Currency",
+   "label": "Net Amount (before tax)",
+   "options": "currency",
+   "read_only": 1
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "section_accounting",
+   "fieldtype": "Section Break",
+   "label": "Accounting"
+  },
+  {
+   "description": "Retention is moved from the customer balance to this account when the Sales Invoice is submitted",
+   "fieldname": "retention_account",
+   "fieldtype": "Link",
+   "label": "Retention Receivable Account",
+   "mandatory_depends_on": "eval:doc.retention_percent>0",
+   "options": "Account"
+  },
+  {
+   "fieldname": "column_break_acc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "sales_invoice",
+   "fieldtype": "Link",
+   "label": "Sales Invoice",
+   "no_copy": 1,
+   "options": "Sales Invoice",
+   "read_only": 1
+  },
+  {
+   "fieldname": "retention_journal_entry",
+   "fieldtype": "Link",
+   "label": "Retention Journal Entry",
+   "no_copy": 1,
+   "options": "Journal Entry",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_remarks",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "Remarks"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Running Account Bill",
+   "print_hide": 1,
+   "read_only": 1
+  }
+ ],
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2026-12-17 12:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Project Contracting",
+ "name": "Running Account Bill",
+ "naming_rule": "By \"Naming Series\" field",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "amend": 1,
+   "cancel": 1,
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "amend": 1,
+   "cancel": 1,
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Projects Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Projects User",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "amend": 1,
+   "cancel": 1,
+   "create": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Accounts Manager",
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Accounts User",
+   "submit": 1,
+   "write": 1
+  }
+ ],
+ "search_fields": "project_boq,customer",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

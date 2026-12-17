@@ -307,3 +307,35 @@ require_type_annotated_api_methods = True
 # List of apps whose translatable strings should be excluded from this app's translations.
 # ignore_translatable_strings_from = []
 
+
+# ---------------------------------------------------------------------------
+# Project Contracting
+# ---------------------------------------------------------------------------
+
+required_apps = ["erpnext"]
+
+before_install = "project_contracting.install.before_install"
+after_install = "project_contracting.install.after_install"
+after_migrate = "project_contracting.install.after_migrate"
+
+_events = "project_contracting.project_contracting.events."
+
+doc_events = {
+	"Quotation": {
+		"on_submit": _events + "quotation_on_submit",
+		"before_cancel": _events + "quotation_before_cancel",
+		"on_cancel": _events + "quotation_on_cancel",
+	},
+	"Sales Order": {
+		"validate": _events + "sales_order_validate",
+		"on_submit": _events + "sales_order_on_submit",
+		"before_cancel": _events + "sales_order_before_cancel",
+		"on_cancel": _events + "sales_order_on_cancel",
+	},
+	"Sales Invoice": {
+		"validate": _events + "sales_invoice_validate",
+		"on_submit": _events + "sales_invoice_on_submit",
+		"before_cancel": _events + "sales_invoice_before_cancel",
+		"on_cancel": _events + "sales_invoice_on_cancel",
+	},
+}

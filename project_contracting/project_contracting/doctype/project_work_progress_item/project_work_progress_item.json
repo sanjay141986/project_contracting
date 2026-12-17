@@ -1,0 +1,147 @@
+{
+ "actions": [],
+ "creation": "2026-12-17 12:00:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "boq_item",
+  "line_id",
+  "item_code",
+  "item_name",
+  "floor",
+  "uom",
+  "column_break_1",
+  "boq_qty",
+  "previous_qty",
+  "current_qty",
+  "cumulative_qty",
+  "balance_qty",
+  "column_break_2",
+  "contract_rate",
+  "current_value",
+  "remarks"
+ ],
+ "fields": [
+  {
+   "fieldname": "boq_item",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "BOQ Row",
+   "read_only": 1
+  },
+  {
+   "fieldname": "line_id",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Line ID",
+   "read_only": 1
+  },
+  {
+   "columns": 2,
+   "fieldname": "item_code",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Item",
+   "options": "Item",
+   "read_only": 1
+  },
+  {
+   "fieldname": "item_name",
+   "fieldtype": "Data",
+   "label": "Item Name",
+   "read_only": 1
+  },
+  {
+   "columns": 1,
+   "fieldname": "floor",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Floor / Area"
+  },
+  {
+   "fieldname": "uom",
+   "fieldtype": "Link",
+   "label": "Unit",
+   "options": "UOM",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "columns": 1,
+   "fieldname": "boq_qty",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Planned Qty (BOQ)",
+   "read_only": 1
+  },
+  {
+   "columns": 1,
+   "fieldname": "previous_qty",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Previously Completed",
+   "read_only": 1
+  },
+  {
+   "columns": 1,
+   "fieldname": "current_qty",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Current Completed Qty"
+  },
+  {
+   "columns": 1,
+   "fieldname": "cumulative_qty",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Cumulative Completed",
+   "read_only": 1
+  },
+  {
+   "columns": 1,
+   "fieldname": "balance_qty",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Balance Qty",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "contract_rate",
+   "fieldtype": "Currency",
+   "label": "Contract Rate",
+   "options": "Company:company:default_currency",
+   "read_only": 1
+  },
+  {
+   "fieldname": "current_value",
+   "fieldtype": "Currency",
+   "label": "Current Work Value",
+   "options": "Company:company:default_currency",
+   "read_only": 1
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "Remarks"
+  }
+ ],
+ "istable": 1,
+ "links": [],
+ "modified": "2026-12-17 12:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Project Contracting",
+ "name": "Project Work Progress Item",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

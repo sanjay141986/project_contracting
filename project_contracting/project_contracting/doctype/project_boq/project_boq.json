@@ -1,0 +1,499 @@
+{
+ "actions": [],
+ "autoname": "naming_series:",
+ "creation": "2026-12-17 12:00:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "naming_series",
+  "title",
+  "customer",
+  "customer_name",
+  "project",
+  "column_break_1",
+  "company",
+  "boq_date",
+  "contract_type",
+  "status",
+  "section_site",
+  "building_name",
+  "site_address",
+  "column_break_site",
+  "total_floors",
+  "flats_per_floor",
+  "total_flats",
+  "section_defaults",
+  "currency",
+  "default_margin_percent",
+  "column_break_def",
+  "project_warehouse",
+  "default_wastage_percent",
+  "section_items",
+  "items",
+  "section_totals",
+  "total_material_cost",
+  "total_labour_cost",
+  "total_other_cost",
+  "column_break_tot",
+  "total_direct_cost",
+  "total_margin",
+  "boq_total",
+  "section_project_charges",
+  "transportation",
+  "site_supervision",
+  "other_expenses",
+  "column_break_pc",
+  "subtotal",
+  "project_margin_percent",
+  "project_margin_amount",
+  "quotation_value",
+  "tab_progress",
+  "per_completed",
+  "completed_value",
+  "column_break_prog",
+  "per_billed",
+  "billed_value",
+  "tab_more",
+  "revision_no",
+  "previous_boq",
+  "revised_boq",
+  "column_break_more",
+  "quotation",
+  "sales_order",
+  "amended_from",
+  "section_notes",
+  "terms"
+ ],
+ "fields": [
+  {
+   "default": "BOQ-.YYYY.-",
+   "fieldname": "naming_series",
+   "fieldtype": "Select",
+   "hidden": 1,
+   "label": "Series",
+   "options": "BOQ-.YYYY.-",
+   "reqd": 1
+  },
+  {
+   "fieldname": "title",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Title",
+   "reqd": 1
+  },
+  {
+   "fieldname": "customer",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Customer",
+   "options": "Customer",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "customer.customer_name",
+   "fieldname": "customer_name",
+   "fieldtype": "Data",
+   "label": "Customer Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "project",
+   "fieldtype": "Link",
+   "in_standard_filter": 1,
+   "label": "Project",
+   "options": "Project"
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "label": "Company",
+   "options": "Company",
+   "remember_last_selected_value": 1,
+   "reqd": 1
+  },
+  {
+   "default": "Today",
+   "fieldname": "boq_date",
+   "fieldtype": "Date",
+   "label": "BOQ Date",
+   "reqd": 1
+  },
+  {
+   "default": "Material + Labour",
+   "fieldname": "contract_type",
+   "fieldtype": "Select",
+   "label": "Contract Type",
+   "options": "Material + Labour\nLabour Only\nMaterial Only",
+   "reqd": 1
+  },
+  {
+   "default": "Draft",
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Status",
+   "no_copy": 1,
+   "options": "Draft\nSubmitted\nQuoted\nContracted\nRevised\nCompleted\nCancelled",
+   "read_only": 1
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "section_site",
+   "fieldtype": "Section Break",
+   "label": "Site Details"
+  },
+  {
+   "fieldname": "building_name",
+   "fieldtype": "Data",
+   "label": "Building Name"
+  },
+  {
+   "fieldname": "site_address",
+   "fieldtype": "Small Text",
+   "label": "Site Address"
+  },
+  {
+   "fieldname": "column_break_site",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "total_floors",
+   "fieldtype": "Int",
+   "label": "Total Floors"
+  },
+  {
+   "fieldname": "flats_per_floor",
+   "fieldtype": "Int",
+   "label": "Flats per Floor"
+  },
+  {
+   "fieldname": "total_flats",
+   "fieldtype": "Int",
+   "label": "Total Flats",
+   "read_only": 1
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "section_defaults",
+   "fieldtype": "Section Break",
+   "label": "Defaults"
+  },
+  {
+   "fieldname": "currency",
+   "fieldtype": "Link",
+   "label": "Currency",
+   "options": "Currency",
+   "reqd": 1
+  },
+  {
+   "default": "10",
+   "fieldname": "default_margin_percent",
+   "fieldtype": "Percent",
+   "label": "Default Overhead & Profit %"
+  },
+  {
+   "fieldname": "column_break_def",
+   "fieldtype": "Column Break"
+  },
+  {
+   "description": "Materials for this project are received into and issued from this warehouse",
+   "fieldname": "project_warehouse",
+   "fieldtype": "Link",
+   "label": "Project Warehouse",
+   "options": "Warehouse"
+  },
+  {
+   "fieldname": "default_wastage_percent",
+   "fieldtype": "Percent",
+   "label": "Default Wastage %"
+  },
+  {
+   "fieldname": "section_items",
+   "fieldtype": "Section Break",
+   "label": "BOQ Items"
+  },
+  {
+   "fieldname": "items",
+   "fieldtype": "Table",
+   "label": "Items",
+   "options": "Project BOQ Item",
+   "reqd": 1
+  },
+  {
+   "fieldname": "section_totals",
+   "fieldtype": "Section Break",
+   "label": "BOQ Totals"
+  },
+  {
+   "fieldname": "total_material_cost",
+   "fieldtype": "Currency",
+   "label": "Material Cost",
+   "options": "currency",
+   "read_only": 1
+  },
+  {
+   "fieldname": "total_labour_cost",
+   "fieldtype": "Currency",
+   "label": "Labour Cost",
+   "options": "currency",
+   "read_only": 1
+  },
+  {
+   "fieldname": "total_other_cost",
+   "fieldtype": "Currency",
+   "label": "Other Charges",
+   "options": "currency",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_tot",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "total_direct_cost",
+   "fieldtype": "Currency",
+   "label": "Direct Cost",
+   "options": "currency",
+   "read_only": 1
+  },
+  {
+   "fieldname": "total_margin",
+   "fieldtype": "Currency",
+   "label": "Overhead & Profit",
+   "options": "currency",
+   "read_only": 1
+  },
+  {
+   "bold": 1,
+   "fieldname": "boq_total",
+   "fieldtype": "Currency",
+   "label": "BOQ Total",
+   "options": "currency",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_project_charges",
+   "fieldtype": "Section Break",
+   "label": "Project-level Charges and Quotation Value"
+  },
+  {
+   "fieldname": "transportation",
+   "fieldtype": "Currency",
+   "label": "Transportation",
+   "options": "currency"
+  },
+  {
+   "fieldname": "site_supervision",
+   "fieldtype": "Currency",
+   "label": "Site Supervision",
+   "options": "currency"
+  },
+  {
+   "fieldname": "other_expenses",
+   "fieldtype": "Currency",
+   "label": "Other Expenses",
+   "options": "currency"
+  },
+  {
+   "fieldname": "column_break_pc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "subtotal",
+   "fieldtype": "Currency",
+   "label": "Subtotal",
+   "options": "currency",
+   "read_only": 1
+  },
+  {
+   "fieldname": "project_margin_percent",
+   "fieldtype": "Percent",
+   "label": "Additional Project Margin %"
+  },
+  {
+   "fieldname": "project_margin_amount",
+   "fieldtype": "Currency",
+   "label": "Additional Project Margin",
+   "options": "currency",
+   "read_only": 1
+  },
+  {
+   "bold": 1,
+   "fieldname": "quotation_value",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Quotation Value (before tax)",
+   "options": "currency",
+   "read_only": 1
+  },
+  {
+   "fieldname": "tab_progress",
+   "fieldtype": "Tab Break",
+   "label": "Progress"
+  },
+  {
+   "fieldname": "per_completed",
+   "fieldtype": "Percent",
+   "label": "% Work Completed",
+   "no_copy": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "completed_value",
+   "fieldtype": "Currency",
+   "label": "Completed Work Value",
+   "no_copy": 1,
+   "options": "currency",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_prog",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "per_billed",
+   "fieldtype": "Percent",
+   "label": "% Billed",
+   "no_copy": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "billed_value",
+   "fieldtype": "Currency",
+   "label": "Billed Value",
+   "no_copy": 1,
+   "options": "currency",
+   "read_only": 1
+  },
+  {
+   "fieldname": "tab_more",
+   "fieldtype": "Tab Break",
+   "label": "More Info"
+  },
+  {
+   "default": "0",
+   "fieldname": "revision_no",
+   "fieldtype": "Int",
+   "label": "Revision No.",
+   "read_only": 1
+  },
+  {
+   "fieldname": "previous_boq",
+   "fieldtype": "Link",
+   "label": "Previous Revision",
+   "options": "Project BOQ",
+   "read_only": 1
+  },
+  {
+   "fieldname": "revised_boq",
+   "fieldtype": "Link",
+   "label": "Superseded By",
+   "no_copy": 1,
+   "options": "Project BOQ",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_more",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "quotation",
+   "fieldtype": "Link",
+   "label": "Quotation",
+   "no_copy": 1,
+   "options": "Quotation",
+   "read_only": 1
+  },
+  {
+   "fieldname": "sales_order",
+   "fieldtype": "Link",
+   "label": "Sales Order",
+   "no_copy": 1,
+   "options": "Sales Order",
+   "read_only": 1
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Project BOQ",
+   "print_hide": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_notes",
+   "fieldtype": "Section Break",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "terms",
+   "fieldtype": "Text Editor",
+   "label": "Terms and Conditions"
+  }
+ ],
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2026-12-17 12:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Project Contracting",
+ "name": "Project BOQ",
+ "naming_rule": "By \"Naming Series\" field",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "amend": 1,
+   "cancel": 1,
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "amend": 1,
+   "cancel": 1,
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Projects Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Projects User",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "search_fields": "title,customer,project",
+ "show_title_field_in_link": 0,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "title",
+ "track_changes": 1
+}

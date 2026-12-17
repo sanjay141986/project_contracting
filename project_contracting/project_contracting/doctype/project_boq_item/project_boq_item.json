@@ -1,0 +1,323 @@
+{
+ "actions": [],
+ "creation": "2026-12-17 12:00:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "item_code",
+  "item_name",
+  "category",
+  "is_stock_item",
+  "column_break_desc",
+  "floor",
+  "uom",
+  "description",
+  "section_takeoff",
+  "calc_floors",
+  "column_break_t1",
+  "calc_units_per_floor",
+  "column_break_t2",
+  "calc_qty_per_unit",
+  "section_qty",
+  "qty",
+  "wastage_percent",
+  "column_break_q",
+  "completed_qty",
+  "billed_qty",
+  "section_rate",
+  "material_rate",
+  "labour_rate",
+  "other_rate",
+  "column_break_r",
+  "direct_rate",
+  "margin_percent",
+  "margin_amount",
+  "selling_rate",
+  "amount",
+  "section_contract",
+  "contract_rate",
+  "contract_amount",
+  "column_break_c",
+  "material_amount",
+  "labour_amount",
+  "other_amount",
+  "section_remarks",
+  "remarks",
+  "line_id",
+  "currency"
+ ],
+ "fields": [
+  {
+   "columns": 2,
+   "fieldname": "item_code",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Item",
+   "options": "Item",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "item_code.item_name",
+   "fieldname": "item_name",
+   "fieldtype": "Data",
+   "label": "Item Name",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "item_code.item_group",
+   "fetch_if_empty": 1,
+   "fieldname": "category",
+   "fieldtype": "Link",
+   "label": "Category",
+   "options": "Item Group"
+  },
+  {
+   "fetch_from": "item_code.is_stock_item",
+   "fieldname": "is_stock_item",
+   "fieldtype": "Check",
+   "label": "Is Stock Item",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_desc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "columns": 1,
+   "fieldname": "floor",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Floor / Area"
+  },
+  {
+   "columns": 1,
+   "fieldname": "uom",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Unit",
+   "options": "UOM",
+   "reqd": 1
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Small Text",
+   "label": "Description"
+  },
+  {
+   "collapsible": 1,
+   "description": "Optional. Fill all three to calculate Quantity = Floors x Units per Floor x Qty per Unit.",
+   "fieldname": "section_takeoff",
+   "fieldtype": "Section Break",
+   "label": "Quantity Take-off"
+  },
+  {
+   "fieldname": "calc_floors",
+   "fieldtype": "Float",
+   "label": "No. of Floors"
+  },
+  {
+   "fieldname": "column_break_t1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "calc_units_per_floor",
+   "fieldtype": "Float",
+   "label": "Units (Flats) per Floor"
+  },
+  {
+   "fieldname": "column_break_t2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "calc_qty_per_unit",
+   "fieldtype": "Float",
+   "label": "Qty per Unit"
+  },
+  {
+   "fieldname": "section_qty",
+   "fieldtype": "Section Break"
+  },
+  {
+   "columns": 1,
+   "fieldname": "qty",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Quantity",
+   "reqd": 1
+  },
+  {
+   "description": "Extra material to buy for cutting, breakage and site needs. Used only for Material Requests.",
+   "fieldname": "wastage_percent",
+   "fieldtype": "Percent",
+   "label": "Wastage %"
+  },
+  {
+   "fieldname": "column_break_q",
+   "fieldtype": "Column Break"
+  },
+  {
+   "description": "Approved through Project Work Progress",
+   "fieldname": "completed_qty",
+   "fieldtype": "Float",
+   "label": "Completed Qty",
+   "no_copy": 1,
+   "read_only": 1
+  },
+  {
+   "description": "Billed through Running Account Bills",
+   "fieldname": "billed_qty",
+   "fieldtype": "Float",
+   "label": "Billed Qty",
+   "no_copy": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_rate",
+   "fieldtype": "Section Break",
+   "label": "Rate Analysis (per unit)"
+  },
+  {
+   "fieldname": "material_rate",
+   "fieldtype": "Currency",
+   "label": "Material Rate",
+   "options": "currency"
+  },
+  {
+   "fieldname": "labour_rate",
+   "fieldtype": "Currency",
+   "label": "Labour Rate",
+   "options": "currency"
+  },
+  {
+   "description": "Accessories, consumables, hire charges",
+   "fieldname": "other_rate",
+   "fieldtype": "Currency",
+   "label": "Other Charges",
+   "options": "currency"
+  },
+  {
+   "fieldname": "column_break_r",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "direct_rate",
+   "fieldtype": "Currency",
+   "label": "Direct Cost",
+   "options": "currency",
+   "read_only": 1
+  },
+  {
+   "fieldname": "margin_percent",
+   "fieldtype": "Percent",
+   "label": "Overhead & Profit %"
+  },
+  {
+   "fieldname": "margin_amount",
+   "fieldtype": "Currency",
+   "label": "Overhead & Profit",
+   "options": "currency",
+   "read_only": 1
+  },
+  {
+   "columns": 1,
+   "fieldname": "selling_rate",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Selling Rate",
+   "options": "currency",
+   "read_only": 1
+  },
+  {
+   "columns": 1,
+   "fieldname": "amount",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Amount",
+   "options": "currency",
+   "read_only": 1
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "section_contract",
+   "fieldtype": "Section Break",
+   "label": "Contract Value"
+  },
+  {
+   "description": "Selling rate plus its share of project-level charges and margin. Used on Quotation and RA Bills.",
+   "fieldname": "contract_rate",
+   "fieldtype": "Currency",
+   "label": "Contract Rate",
+   "options": "currency",
+   "read_only": 1
+  },
+  {
+   "fieldname": "contract_amount",
+   "fieldtype": "Currency",
+   "label": "Contract Amount",
+   "options": "currency",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_c",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "material_amount",
+   "fieldtype": "Currency",
+   "label": "Estimated Material Cost",
+   "options": "currency",
+   "read_only": 1
+  },
+  {
+   "fieldname": "labour_amount",
+   "fieldtype": "Currency",
+   "label": "Estimated Labour Cost",
+   "options": "currency",
+   "read_only": 1
+  },
+  {
+   "fieldname": "other_amount",
+   "fieldtype": "Currency",
+   "label": "Estimated Other Cost",
+   "options": "currency",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_remarks",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "Remarks / Specification"
+  },
+  {
+   "description": "Stable key that links this line across BOQ revisions",
+   "fieldname": "line_id",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Line ID",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "parent.currency",
+   "fieldname": "currency",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "label": "Currency",
+   "options": "Currency"
+  }
+ ],
+ "istable": 1,
+ "links": [],
+ "modified": "2026-12-17 12:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Project Contracting",
+ "name": "Project BOQ Item",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

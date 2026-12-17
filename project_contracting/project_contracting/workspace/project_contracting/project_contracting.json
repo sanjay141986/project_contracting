@@ -1,0 +1,469 @@
+{
+ "app": "project_contracting",
+ "charts": [
+  {
+   "chart_name": "Project Cost vs Billing",
+   "label": "Project Cost vs Billing"
+  },
+  {
+   "chart_name": "Monthly RA Billing",
+   "label": "Monthly RA Billing"
+  },
+  {
+   "chart_name": "BOQ by Status",
+   "label": "BOQ by Status"
+  }
+ ],
+ "content": "[{\"id\": \"4ccdcbc7ec\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\"><b>Project Contracting</b></span>\", \"col\": 12}}, {\"id\": \"3f72fcb629\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Active Contracts\", \"col\": 3}}, {\"id\": \"f80d5db779\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Contract Value\", \"col\": 3}}, {\"id\": \"61fc5dcd45\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Work Completed Value\", \"col\": 3}}, {\"id\": \"33e5e1f64f\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"RA Billed Value\", \"col\": 3}}, {\"id\": \"692a871f35\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Retention Withheld\", \"col\": 3}}, {\"id\": \"60f8a7eadf\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Work Pending Approval\", \"col\": 3}}, {\"id\": \"1fe41143c1\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"RA Bills to Invoice\", \"col\": 3}}, {\"id\": \"7ea3a89058\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Quotations Pending\", \"col\": 3}}, {\"id\": \"7f3fa7aa05\", \"type\": \"spacer\", \"data\": {\"col\": 12}}, {\"id\": \"6e0feafecf\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\"><b>Quick Access</b></span>\", \"col\": 12}}, {\"id\": \"98a87de328\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Project BOQ\", \"col\": 4}}, {\"id\": \"179412775a\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Work Progress\", \"col\": 4}}, {\"id\": \"da8e336ef6\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"RA Bill\", \"col\": 4}}, {\"id\": \"bede794b54\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Project\", \"col\": 4}}, {\"id\": \"a3557651f2\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Project Profitability\", \"col\": 4}}, {\"id\": \"c291de0796\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Dashboard\", \"col\": 4}}, {\"id\": \"e26fd7c8b4\", \"type\": \"chart\", \"data\": {\"chart_name\": \"Project Cost vs Billing\", \"col\": 12}}, {\"id\": \"3a311ff8b8\", \"type\": \"chart\", \"data\": {\"chart_name\": \"Monthly RA Billing\", \"col\": 6}}, {\"id\": \"b9869bec82\", \"type\": \"chart\", \"data\": {\"chart_name\": \"BOQ by Status\", \"col\": 6}}, {\"id\": \"33cfd1ff8d\", \"type\": \"spacer\", \"data\": {\"col\": 12}}, {\"id\": \"1077af1714\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\"><b>Reports &amp; Masters</b></span>\", \"col\": 12}}, {\"id\": \"cfa7aca6dd\", \"type\": \"card\", \"data\": {\"card_name\": \"Estimation and Contract\", \"col\": 4}}, {\"id\": \"c3e33b5961\", \"type\": \"card\", \"data\": {\"card_name\": \"Procurement and Stock\", \"col\": 4}}, {\"id\": \"89aab98d05\", \"type\": \"card\", \"data\": {\"card_name\": \"Execution and Billing\", \"col\": 4}}, {\"id\": \"b97cb53cf8\", \"type\": \"card\", \"data\": {\"card_name\": \"Reports\", \"col\": 4}}, {\"id\": \"73d1fddb73\", \"type\": \"card\", \"data\": {\"card_name\": \"Masters\", \"col\": 4}}]",
+ "creation": "2026-12-17 18:30:00.000000",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "construction",
+ "idx": 0,
+ "is_hidden": 0,
+ "label": "Project Contracting",
+ "links": [
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Estimation and Contract",
+   "link_count": 5,
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Project BOQ",
+   "link_count": 0,
+   "link_to": "Project BOQ",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Quotation",
+   "link_count": 0,
+   "link_to": "Quotation",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Sales Order",
+   "link_count": 0,
+   "link_to": "Sales Order",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Project",
+   "link_count": 0,
+   "link_to": "Project",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Task",
+   "link_count": 0,
+   "link_to": "Task",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Procurement and Stock",
+   "link_count": 6,
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Material Request",
+   "link_count": 0,
+   "link_to": "Material Request",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Request for Quotation",
+   "link_count": 0,
+   "link_to": "Request for Quotation",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Supplier Quotation",
+   "link_count": 0,
+   "link_to": "Supplier Quotation",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Purchase Order",
+   "link_count": 0,
+   "link_to": "Purchase Order",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Purchase Receipt",
+   "link_count": 0,
+   "link_to": "Purchase Receipt",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Stock Entry",
+   "link_count": 0,
+   "link_to": "Stock Entry",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Execution and Billing",
+   "link_count": 6,
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Project Work Progress",
+   "link_count": 0,
+   "link_to": "Project Work Progress",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Timesheet",
+   "link_count": 0,
+   "link_to": "Timesheet",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Running Account Bill",
+   "link_count": 0,
+   "link_to": "Running Account Bill",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Sales Invoice",
+   "link_count": 0,
+   "link_to": "Sales Invoice",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Purchase Invoice",
+   "link_count": 0,
+   "link_to": "Purchase Invoice",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Payment Entry",
+   "link_count": 0,
+   "link_to": "Payment Entry",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Reports",
+   "link_count": 6,
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Contract Project Profitability",
+   "link_count": 0,
+   "link_to": "Contract Project Profitability",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "BOQ Item Status",
+   "link_count": 0,
+   "link_to": "BOQ Item Status",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Measurement Book",
+   "link_count": 0,
+   "link_to": "Measurement Book",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Project Summary",
+   "link_count": 0,
+   "link_to": "Project Summary",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Project wise Stock Tracking",
+   "link_count": 0,
+   "link_to": "Project wise Stock Tracking",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Accounts Receivable",
+   "link_count": 0,
+   "link_to": "Accounts Receivable",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Masters",
+   "link_count": 7,
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Customer",
+   "link_count": 0,
+   "link_to": "Customer",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Supplier",
+   "link_count": 0,
+   "link_to": "Supplier",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Item",
+   "link_count": 0,
+   "link_to": "Item",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Item Group",
+   "link_count": 0,
+   "link_to": "Item Group",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "UOM",
+   "link_count": 0,
+   "link_to": "UOM",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Warehouse",
+   "link_count": 0,
+   "link_to": "Warehouse",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Activity Type",
+   "link_count": 0,
+   "link_to": "Activity Type",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  }
+ ],
+ "modified": "2026-12-17 18:30:00.000000",
+ "modified_by": "Administrator",
+ "module": "Project Contracting",
+ "name": "Project Contracting",
+ "number_cards": [
+  {
+   "label": "Active Contracts",
+   "number_card_name": "Active Contracts"
+  },
+  {
+   "label": "Contract Value",
+   "number_card_name": "Contract Value"
+  },
+  {
+   "label": "Work Completed Value",
+   "number_card_name": "Work Completed Value"
+  },
+  {
+   "label": "RA Billed Value",
+   "number_card_name": "RA Billed Value"
+  },
+  {
+   "label": "Retention Withheld",
+   "number_card_name": "Retention Withheld"
+  },
+  {
+   "label": "Work Pending Approval",
+   "number_card_name": "Work Pending Approval"
+  },
+  {
+   "label": "RA Bills to Invoice",
+   "number_card_name": "RA Bills to Invoice"
+  },
+  {
+   "label": "Quotations Pending",
+   "number_card_name": "Quotations Pending"
+  }
+ ],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "restrict_to_domain": "",
+ "roles": [],
+ "sequence_id": 12.0,
+ "shortcuts": [
+  {
+   "color": "Blue",
+   "doc_view": "List",
+   "format": "{} Draft",
+   "label": "Project BOQ",
+   "link_to": "Project BOQ",
+   "stats_filter": "{\"status\": \"Draft\"}",
+   "type": "DocType"
+  },
+  {
+   "color": "Orange",
+   "doc_view": "List",
+   "format": "{} Pending Approval",
+   "label": "Work Progress",
+   "link_to": "Project Work Progress",
+   "stats_filter": "{\"workflow_state\": \"Pending Approval\"}",
+   "type": "DocType"
+  },
+  {
+   "color": "Green",
+   "doc_view": "List",
+   "format": "{} To Invoice",
+   "label": "RA Bill",
+   "link_to": "Running Account Bill",
+   "stats_filter": "{\"status\": \"Submitted\"}",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Project",
+   "link_to": "Project",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Project Profitability",
+   "link_to": "Contract Project Profitability",
+   "report_ref_doctype": "Project",
+   "type": "Report"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Dashboard",
+   "link_to": "Project Contracting",
+   "type": "Dashboard"
+  }
+ ],
+ "standard": 1,
+ "title": "Project Contracting",
+ "type": "Workspace"
+}

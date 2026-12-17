@@ -1,0 +1,62 @@
+{
+ "cards": [
+  {
+   "card": "Active Contracts"
+  },
+  {
+   "card": "Contract Value"
+  },
+  {
+   "card": "Work Completed Value"
+  },
+  {
+   "card": "RA Billed Value"
+  },
+  {
+   "card": "Retention Withheld"
+  },
+  {
+   "card": "Work Pending Approval"
+  },
+  {
+   "card": "RA Bills to Invoice"
+  },
+  {
+   "card": "Quotations Pending"
+  }
+ ],
+ "charts": [
+  {
+   "chart": "Project Cost vs Billing",
+   "width": "Full"
+  },
+  {
+   "chart": "Monthly RA Billing",
+   "width": "Half"
+  },
+  {
+   "chart": "Monthly Work Measured",
+   "width": "Half"
+  },
+  {
+   "chart": "BOQ by Status",
+   "width": "Half"
+  },
+  {
+   "chart": "Contract Value by Customer",
+   "width": "Half"
+  }
+ ],
+ "creation": "2026-12-17 18:30:00.000000",
+ "dashboard_name": "Project Contracting",
+ "docstatus": 0,
+ "doctype": "Dashboard",
+ "idx": 0,
+ "is_default": 0,
+ "is_standard": 1,
+ "modified": "2026-12-17 18:30:00.000000",
+ "modified_by": "Administrator",
+ "module": "Project Contracting",
+ "name": "Project Contracting",
+ "owner": "Administrator"
+}
